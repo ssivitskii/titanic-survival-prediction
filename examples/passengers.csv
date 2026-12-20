@@ -1,0 +1,5 @@
+pclass,name,sex,age,sibsp,parch,fare,cabin,embarked
+1,"Smith, Mrs. Anna",female,34,1,0,80.0,C85,C
+3,"Brown, Mr. John",male,22,0,0,7.25,,S
+2,"Green, Master. Tom",male,4,1,1,26.0,,S
+3,"White, Miss. Mary",female,,0,0,,,Q

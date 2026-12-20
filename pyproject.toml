@@ -1,0 +1,20 @@
+[project]
+name = "titanic-survival-prediction"
+version = "0.1.0"
+description = "Предсказание выживания пассажиров «Титаника» на scikit-learn"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.0",
+    "scikit-learn>=1.4",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
